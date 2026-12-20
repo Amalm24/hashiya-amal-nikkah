@@ -141,3 +141,41 @@ body.locked {
     visibility: hidden;
     pointer-events: none;
 }
+/* ===== FIX INVITATION DISPLAY ===== */
+
+body {
+    overflow-x: hidden;
+}
+
+body.locked {
+    overflow: hidden;
+}
+
+#cover-screen {
+    z-index: 9999;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#cover-screen.opened {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+main {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
+
+main .reveal,
+main .reveal.visible {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
