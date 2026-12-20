@@ -41,8 +41,12 @@ body.locked { overflow:hidden; }
 .map-link { position:relative; display:inline-block; font:400 11px 'Montserrat',sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#5a574b; padding-bottom:6px; text-decoration:none; }
 .map-link::after { content:''; position:absolute; left:0; right:0; bottom:0; height:1px; background:#b39f7e; }
 .map-link:hover { color:#3b3a30; }
-.side-vine { position:absolute; top:0; bottom:0; width:34px; pointer-events:none; opacity:.8; }
-.side-vine.l { left:2px; } .side-vine.r { right:2px; transform:scaleX(-1); }
+.side-vine { position:absolute; top:0; bottom:0; width:100px; pointer-events:none; mix-blend-mode:multiply; background:url('floral-vine.png') right top / 100% auto repeat-y; }
+.side-vine.r { right:0; }
+.side-vine.l { left:0; transform:scaleX(-1); }
+.side-vine.cover { height:62%; width:175px; background:url('floral-vine.png') right bottom / auto 100% no-repeat; }
+.side-vine.r.cover { top:auto; bottom:0; }
+.side-vine.l.cover { top:0; bottom:auto; transform:rotate(180deg); }
 .soft-card { background:#faf7f2; border:1px solid #e2dacb; border-radius:24px; box-shadow:0 12px 32px rgba(90,87,75,.08); }
 @media (prefers-reduced-motion:reduce){ .chandelier-sway,.candle-flame,.pulse-prompt,.petal{animation:none} .reveal{opacity:1;transform:none} }
 </style>
@@ -52,152 +56,42 @@ body.locked { overflow:hidden; }
 <!-- Shared SVG defs (kept rendered but zero-size so patterns work) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <g id="gold-chandelier" fill="none" stroke="#b39f7e" stroke-linecap="round" stroke-linejoin="round">
-
-  <!-- Delicate outer & inner arch -->
-  <path d="M40 96 Q38 42 100 18 Q162 42 160 96" stroke-width="1.2" opacity="0.9"/>
-  <path d="M50 96 Q48 48 100 28 Q152 48 150 96" stroke-width="0.7" stroke-dasharray="2 3" opacity="0.7"/>
-
-  <!-- Central 8-petal floral rosette (lotus/mandala style) -->
-  <g transform="translate(100 62)">
-    <!-- Outer pointed petals -->
-    <g stroke-width="1.1">
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(45)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(90)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(135)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(180)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(225)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(270)"/>
-      <path d="M0 -4 C-6 -14 -5 -26 0 -30 C5 -26 6 -14 0 -4 Z" fill="#f7f2e7" fill-opacity="0.6" transform="rotate(315)"/>
+    <g id="lantern" fill="none" stroke="#b39f7e" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+      <circle cy="2" r="2"/>
+      <path d="M-8 14 Q-8 7 0 5 Q8 7 8 14 Z" fill="#c9b489" fill-opacity=".45"/>
+      <path d="M-9 14 H9 C16 25 15 38 0 52 C-15 38 -16 25 -9 14 Z" fill="#f7f2e7" fill-opacity=".7"/>
+      <path d="M0 14 V52 M-4.5 14 C-10 26 -8 40 0 52 M4.5 14 C10 26 8 40 0 52" stroke-width=".6" opacity=".8"/>
+      <ellipse class="candle-flame" cx="0" cy="31" rx="3.2" ry="7" fill="#f3d285" stroke="none"/>
+      <path d="M0 52 L2.5 55 L0 58 L-2.5 55 Z" fill="#c9b489" stroke="none"/>
+      <path d="M0 58 V63" stroke-width=".8"/>
+      <circle cy="64.5" r="1.6" fill="#c9b489" stroke="none"/>
     </g>
-
-    <!-- Inner petal accents -->
-    <g stroke-width="0.8" opacity="0.85">
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(22.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(67.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(112.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(157.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(202.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(247.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(292.5)"/>
-      <path d="M0 -2 C-3 -9 -3 -16 0 -19 C3 -16 3 -9 0 -2 Z" transform="rotate(337.5)"/>
+    <g id="gold-chandelier" fill="none" stroke="#b39f7e" stroke-linecap="round">
+      <path d="M26 12 H174" stroke-width="1.2"/>
+      <path d="M100 12 V3" stroke-width="1"/>
+      <path d="M100 0 L103 3 L100 6 L97 3 Z" fill="#c9b489" stroke="none"/>
+      <circle cx="26" cy="12" r="2" fill="#c9b489" stroke="none"/>
+      <circle cx="174" cy="12" r="2" fill="#c9b489" stroke="none"/>
+      <g stroke-width=".7" stroke-dasharray="1.5 2">
+        <path d="M100 12 V37"/><path d="M62 12 V28"/><path d="M138 12 V28"/>
+        <path d="M32 12 V20"/><path d="M168 12 V20"/>
+      </g>
+      <use href="#lantern" transform="translate(100 36) scale(1.15)"/>
+      <use href="#lantern" transform="translate(62 28) scale(.85)"/>
+      <use href="#lantern" transform="translate(138 28) scale(.85)"/>
+      <use href="#lantern" transform="translate(32 20) scale(.6)"/>
+      <use href="#lantern" transform="translate(168 20) scale(.6)"/>
     </g>
-
-    <!-- Center ring & bead -->
-    <circle r="7.5" fill="#f7f2e7" stroke-width="0.9"/>
-    <circle r="4" fill="#c9b489" stroke="none"/>
-  </g>
-
-  <!-- Left botanical vine & leaves -->
-  <g stroke-width="1">
-    <path d="M74 88 Q54 80 46 60 Q43 50 48 40"/>
-    <!-- Leaves -->
-    <path d="M62 82 Q58 73 50 74 Q54 82 62 82 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M53 72 Q44 70 40 62 Q48 63 53 72 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M47 61 Q54 55 56 47 Q48 52 47 61 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M46 50 Q38 46 37 38 Q44 42 46 50 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <!-- Small bud -->
-    <circle cx="49" cy="36" r="2.2" fill="#c9b489" stroke="none"/>
-  </g>
-
-  <!-- Right botanical vine & leaves (mirrored) -->
-  <g transform="translate(200 0) scale(-1 1)" stroke-width="1">
-    <path d="M74 88 Q54 80 46 60 Q43 50 48 40"/>
-    <path d="M62 82 Q58 73 50 74 Q54 82 62 82 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M53 72 Q44 70 40 62 Q48 63 53 72 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M47 61 Q54 55 56 47 Q48 52 47 61 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <path d="M46 50 Q38 46 37 38 Q44 42 46 50 Z" fill="#c9b489" fill-opacity="0.35"/>
-    <circle cx="49" cy="36" r="2.2" fill="#c9b489" stroke="none"/>
-  </g>
-
-  <!-- Top & bottom diamond finials with delicate side dots -->
-  <g fill="#c9b489" stroke="none">
-    <!-- Top finial -->
-    <path d="M100 6 L103.5 11.5 L100 17 L96.5 11.5 Z"/>
-    <circle cx="91" cy="11.5" r="1.4"/>
-    <circle cx="109" cy="11.5" r="1.4"/>
-
-    <!-- Bottom finial -->
-    <path d="M100 100 L103.5 105.5 L100 111 L96.5 105.5 Z"/>
-    <circle cx="91" cy="105.5" r="1.4"/>
-    <circle cx="109" cy="105.5" r="1.4"/>
-  </g>
-
-  <!-- Subtle bottom horizontal stem -->
-  <path d="M74 105.5 L87 105.5 M113 105.5 L126 105.5" stroke-width="0.8" opacity="0.7"/>
-
-</g>
-      <g fill="#faf7f2" stroke="#c5bba5" stroke-width=".6">
-        <rect x="39" y="54" width="6" height="10" rx="1.5"/><rect x="61" y="60" width="6" height="10" rx="1.5"/>
-        <rect x="80" y="64" width="5.5" height="9" rx="1.5"/><rect x="114.5" y="64" width="5.5" height="9" rx="1.5"/>
-        <rect x="133" y="60" width="6" height="10" rx="1.5"/><rect x="155" y="54" width="6" height="10" rx="1.5"/>
-      </g>
-      <g fill="#f3d285">
-        <ellipse class="candle-flame" cx="42" cy="49" rx="2.6" ry="5.5"/><ellipse class="candle-flame" cx="64" cy="55" rx="2.5" ry="5"/>
-        <ellipse class="candle-flame" cx="82.7" cy="59.5" rx="2.3" ry="4.8"/><ellipse class="candle-flame" cx="117.2" cy="59.5" rx="2.3" ry="4.8"/>
-        <ellipse class="candle-flame" cx="136" cy="55" rx="2.5" ry="5"/><ellipse class="candle-flame" cx="158" cy="49" rx="2.6" ry="5.5"/>
-      </g>
-      <g fill="none" stroke="#c9b489" stroke-width=".8" stroke-dasharray="1.5 2">
-        <path d="M98 42 Q70 50 42 64"/><path d="M102 42 Q130 50 158 64"/>
-        <path d="M42 64 Q53 86 64 70"/><path d="M158 64 Q147 86 136 70"/>
-        <path d="M64 70 Q82 110 100 96"/><path d="M136 70 Q118 110 100 96"/>
-      </g>
-      <g fill="#faf7f2" stroke="#b39f7e" stroke-width=".6">
-        <ellipse cx="42" cy="76" rx="2" ry="4"/><ellipse cx="64" cy="84" rx="2" ry="4"/><ellipse cx="83" cy="96" rx="2.1" ry="4.2"/>
-        <ellipse cx="100" cy="108" rx="3" ry="5.8"/><ellipse cx="117" cy="96" rx="2.1" ry="4.2"/>
-        <ellipse cx="136" cy="84" rx="2" ry="4"/><ellipse cx="158" cy="76" rx="2" ry="4"/>
-      </g>
-   </g>
-   <pattern id="vine" x="0" y="0" width="100" height="180"
-         patternUnits="userSpaceOnUse">
-
-  <!-- Flowing central stem -->
-  <path d="M50 0 C20 35 80 65 50 90
-           C20 120 80 145 50 180"
-        fill="none" stroke="#b39f7e"
-        stroke-width="1.2" opacity="0.65"/>
-
-  <!-- Flowers -->
-  <g fill="none" stroke="#b39f7e"
-     stroke-width="1" opacity="0.7">
-
-    <g transform="translate(50 45)">
-      <ellipse cy="-8" rx="4" ry="7"/>
-      <ellipse cy="8" rx="4" ry="7"/>
-      <ellipse cx="-8" rx="7" ry="4"/>
-      <ellipse cx="8" rx="7" ry="4"/>
-      <circle r="2.5" fill="#c9b489"/>
-    </g>
-
-    <g transform="translate(50 135)">
-      <ellipse cy="-8" rx="4" ry="7"/>
-      <ellipse cy="8" rx="4" ry="7"/>
-      <ellipse cx="-8" rx="7" ry="4"/>
-      <ellipse cx="8" rx="7" ry="4"/>
-      <circle r="2.5" fill="#c9b489"/>
-    </g>
-
-  </g>
-
-  <!-- Leaves -->
-  <g fill="#c9b489" opacity="0.5">
-    <path d="M45 25 Q20 8 18 28 Q32 35 45 25Z"/>
-    <path d="M55 65 Q80 48 82 68 Q68 75 55 65Z"/>
-    <path d="M45 110 Q20 93 18 113 Q32 120 45 110Z"/>
-    <path d="M55 155 Q80 138 82 158 Q68 165 55 155Z"/>
-  </g>
-
-</pattern>
   </defs>
 </svg>
 
 <!-- COVER -->
 <div id="cover-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-[#dfd8ca] cursor-pointer" role="button" tabindex="0" aria-label="Tap to open invitation">
   <div class="relative w-full max-w-[480px] h-full sm:h-[94vh] sm:rounded-[28px] overflow-hidden linen-paper shadow-2xl flex flex-col items-center justify-center px-6 py-10 text-center">
-    
-    <svg class="side-vine l embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-    <svg class="side-vine r embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
+   <div class="absolute inset-y-5 inset-x-[38px] border border-stoneLight pointer-events-none"></div>
+    <div class="absolute inset-y-[26px] inset-x-[44px] border border-dashed border-[#c5bba5] pointer-events-none"></div>
+    <div class="side-vine l cover" aria-hidden="true"></div>
+    <div class="side-vine r cover" aria-hidden="true"></div>
 
     <div class="chandelier-sway -mt-12 mb-4 relative z-10">
       <svg class="w-48 h-32 mx-auto" viewBox="0 0 200 120" aria-hidden="true"><use href="#gold-chandelier"/></svg>
@@ -217,8 +111,8 @@ body.locked { overflow:hidden; }
 
 <!-- MAIN -->
 <main class="relative w-full max-w-[480px] min-h-screen linen-paper shadow-[0_0_50px_rgba(59,58,48,0.14)] overflow-hidden">
-  <svg class="side-vine l embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-  <svg class="side-vine r embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
+  <div class="side-vine l" aria-hidden="true"></div>
+  <div class="side-vine r" aria-hidden="true"></div>
 
   <!-- 1: Bismillah -->
   <section class="relative px-10 pt-10 pb-16 text-center reveal">
@@ -235,7 +129,7 @@ body.locked { overflow:hidden; }
 
   <!-- 2: Bride & Groom -->
   <section class="relative px-10 py-14 text-center overflow-hidden reveal">
-    <div class="petal" style="left:14%;animation-duration:9.5s"></div>
+        <div class="petal" style="left:14%;animation-duration:9.5s"></div>
     <div class="petal" style="left:38%;animation-duration:12s;animation-delay:2.2s"></div>
     <div class="petal" style="left:65%;animation-duration:10.5s;animation-delay:4.1s"></div>
     <div class="petal" style="left:82%;animation-duration:13s;animation-delay:1.5s"></div>
@@ -279,6 +173,7 @@ body.locked { overflow:hidden; }
     </div>
     <p class="font-serif italic text-[16px] text-softBrown mt-4">Wednesday, 6 January 2027</p>
   </section>
+<section class="relative px-8 pb-14 text-center reveal">
     <div class="flex items-center justify-center gap-3 my-8"><span class="h-px w-14 bg-stoneLight"></span><span class="text-goldTaupe text-sm">✦</span><span class="h-px w-14 bg-stoneLight"></span></div>
     <p class="font-serif italic text-[22px] text-goldTaupe text-center w-full">Hashiya &amp; Amal</p>
   </section>
