@@ -20,10 +20,10 @@ tailwind.config = { theme: { extend: {
 <style>
 :root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light; }
 html { scroll-behavior:smooth; scroll-padding-top:env(safe-area-inset-top,0px); }
-body { background:#dfd8ca; color:#3b3a30; margin:0; overflow-x:hidden; }
+body { background:#eadcc3; color:#3b3a30; margin:0; overflow-x:hidden; }
 body.locked { overflow:hidden; }
-.linen-paper { background-color:#efeae0;
-  background-image:radial-gradient(rgba(156,138,108,.06) 1px,transparent 0),radial-gradient(rgba(59,58,48,.03) 1px,transparent 0),linear-gradient(180deg,#f3efe6,#efeae0 50%,#e8e1d4);
+.linen-paper { background-color:#fbefdb;
+  background-image:radial-gradient(rgba(156,138,108,.05) 1px,transparent 0),radial-gradient(rgba(59,58,48,.025) 1px,transparent 0),linear-gradient(180deg,#fcf2e2,#fbefdb 50%,#f9e9cf);
   background-size:28px 28px,19px 19px,100% 100%; background-position:0 0,9px 9px,0 0; }
 .embossed { filter:drop-shadow(1px 1.5px 1px rgba(250,247,242,.95)) drop-shadow(-1px -1px 1.5px rgba(156,138,108,.35)); }
 @keyframes sway { 0%,100%{transform:rotate(-.8deg)} 50%{transform:rotate(.8deg)} }
@@ -41,10 +41,10 @@ body.locked { overflow:hidden; }
 .map-link { position:relative; display:inline-block; font:400 11px 'Montserrat',sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#5a574b; padding-bottom:6px; text-decoration:none; }
 .map-link::after { content:''; position:absolute; left:0; right:0; bottom:0; height:1px; background:#b39f7e; }
 .map-link:hover { color:#3b3a30; }
-.side-vine { position:absolute; top:0; bottom:0; width:100px; pointer-events:none; mix-blend-mode:multiply; background:url('floral-vine.png') right top / 100% auto repeat-y; }
+.side-vine { position:absolute; top:0; bottom:0; width:100px; pointer-events:none; background:url('floral-vine.png') right top / 100% auto repeat-y; -webkit-mask-image:linear-gradient(to left,#000 60%,transparent); mask-image:linear-gradient(to left,#000 60%,transparent); }
 .side-vine.r { right:0; }
 .side-vine.l { left:0; transform:scaleX(-1); }
-.side-vine.cover { height:62%; width:175px; background:url('floral-vine.png') right bottom / auto 100% no-repeat; }
+.side-vine.cover { height:62%; width:175px; background:url('floral-vine.png') right bottom / auto 100% no-repeat; -webkit-mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); -webkit-mask-composite:source-in; mask-composite:intersect; }
 .side-vine.r.cover { top:auto; bottom:0; }
 .side-vine.l.cover { top:0; bottom:auto; transform:rotate(180deg); }
 .soft-card { background:#faf7f2; border:1px solid #e2dacb; border-radius:24px; box-shadow:0 12px 32px rgba(90,87,75,.08); }
@@ -86,7 +86,7 @@ body.locked { overflow:hidden; }
 </svg>
 
 <!-- COVER -->
-<div id="cover-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-[#dfd8ca] cursor-pointer" role="button" tabindex="0" aria-label="Tap to open invitation">
+<div id="cover-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-[#eadcc3] cursor-pointer" role="button" tabindex="0" aria-label="Tap to open invitation">
   <div class="relative w-full max-w-[480px] h-full sm:h-[94vh] sm:rounded-[28px] overflow-hidden linen-paper shadow-2xl flex flex-col items-center justify-center px-6 py-10 text-center">
    <div class="absolute inset-y-5 inset-x-[38px] border border-stoneLight pointer-events-none"></div>
     <div class="absolute inset-y-[26px] inset-x-[44px] border border-dashed border-[#c5bba5] pointer-events-none"></div>
