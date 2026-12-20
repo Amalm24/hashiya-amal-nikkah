@@ -149,24 +149,38 @@ body.locked { overflow:hidden; }
         <ellipse cx="136" cy="84" rx="2" ry="4"/><ellipse cx="158" cy="76" rx="2" ry="4"/>
       </g>
     </g>
-    <pattern id="vine" x="0" y="0" width="38" height="60" patternUnits="userSpaceOnUse">
-  <!-- Outer fine border line -->
-  <line x1="6" y1="0" x2="6" y2="60" stroke="#c5bba5" stroke-width="0.8"/>
-  <line x1="10" y1="0" x2="10" y2="60" stroke="#b39f7e" stroke-width="0.6" stroke-dasharray="2 3"/>
+   <pattern id="vine" x="0" y="0" width="52" height="85"
+         patternUnits="userSpaceOnUse">
 
-  <!-- Interlocking arch/scallop curve -->
-  <path d="M10 0 Q30 15, 10 30 Q30 45, 10 60" fill="none" stroke="#b39f7e" stroke-width="1"/>
+  <!-- Delicate flowing stem -->
+  <path d="M25 0 Q12 20 26 42 Q40 63 25 85"
+        fill="none" stroke="#b39f7e"
+        stroke-width="0.8" opacity="0.38"/>
 
-  <!-- Small diamond motifs inside each scallop -->
-  <path d="M18 11 L22 15 L18 19 L14 15 Z" fill="#faf7f2" stroke="#b39f7e" stroke-width="0.75"/>
-  <circle cx="18" cy="15" r="1.2" fill="#c9b489"/>
+  <!-- Small flower -->
+  <g transform="translate(25 22)" opacity="0.48"
+     stroke="#b39f7e" stroke-width="0.65" fill="none">
+    <ellipse cy="-5" rx="2.5" ry="4"/>
+    <ellipse cy="5" rx="2.5" ry="4"/>
+    <ellipse cx="-5" cy="0" rx="4" ry="2.5"/>
+    <ellipse cx="5" cy="0" rx="4" ry="2.5"/>
+    <circle r="1.5" fill="#c9b489" stroke="none"/>
+  </g>
 
-  <path d="M18 41 L22 45 L18 49 L14 45 Z" fill="#faf7f2" stroke="#b39f7e" stroke-width="0.75"/>
-  <circle cx="18" cy="45" r="1.2" fill="#c9b489"/>
+  <!-- Leaves -->
+  <path d="M22 42 Q8 32 10 23 Q23 27 22 42"
+        fill="none" stroke="#b39f7e" stroke-width="0.8" opacity="0.4"/>
 
-  <!-- Outer accent dots -->
-  <circle cx="29" cy="30" r="1.4" fill="#c9b489"/>
-  <circle cx="29" cy="0" r="1.4" fill="#c9b489"/>
+  <path d="M28 57 Q42 46 42 39 Q29 43 28 57"
+        fill="none" stroke="#b39f7e" stroke-width="0.8" opacity="0.4"/>
+
+  <path d="M23 72 Q10 64 11 57 Q23 60 23 72"
+        fill="none" stroke="#b39f7e" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Tiny floral accents -->
+  <circle cx="25" cy="5" r="1" fill="#c9b489" opacity="0.4"/>
+  <circle cx="25" cy="82" r="1" fill="#c9b489" opacity="0.4"/>
+
 </pattern>
   </defs>
 </svg>
