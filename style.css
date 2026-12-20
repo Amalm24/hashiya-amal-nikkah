@@ -125,3 +125,19 @@ main section:last-child {
         font-size: 34px;
     }
 }
+body.locked {
+    overflow: hidden;
+}
+
+#cover-screen {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#cover-screen.opened {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
