@@ -179,3 +179,8 @@ main .reveal.visible {
     visibility: visible !important;
     transform: none !important;
 }
+main .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+}
