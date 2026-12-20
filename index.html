@@ -1,213 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Nikkah Ceremony | Hashiya Fathima KV &amp; Amal Mujeeb</title>
-<meta name="claude:search" content="A mobile-first digital wedding invitation for the Nikkah ceremony of Hashiya Fathima KV and Amal Mujeeb on 6th January 2027. A tap-to-open cover with a gold chandelier leads to a scrolling linen-paper card with the Bismillah, family details and venue. Also known as an e-invite or wedding card." />
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
-<script>
-tailwind.config = { theme: { extend: {
-  colors: { creamCard:'#faf7f2', stoneLight:'#d4cbb8', borderSoft:'#e2dacb', goldTaupe:'#9c8a6c', goldLight:'#b39f7e', oliveCharcoal:'#3b3a30', mutedBrown:'#5a574b', softBrown:'#757063' },
-  fontFamily: { serif:['"Cormorant Garamond"','Georgia','serif'], arabic:['"Amiri"','serif'], sans:['"Montserrat"','sans-serif'] }
-}}};
-</script>
-<style>
-:root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); color-scheme:light; }
-html { scroll-behavior:smooth; scroll-padding-top:env(safe-area-inset-top,0px); }
-body { background:#dfd8ca; color:#3b3a30; margin:0; overflow-x:hidden; }
-body.locked { overflow:hidden; }
-.linen-paper { background-color:#efeae0;
-  background-image:radial-gradient(rgba(156,138,108,.06) 1px,transparent 0),radial-gradient(rgba(59,58,48,.03) 1px,transparent 0),linear-gradient(180deg,#f3efe6,#efeae0 50%,#e8e1d4);
-  background-size:28px 28px,19px 19px,100% 100%; background-position:0 0,9px 9px,0 0; }
-.embossed { filter:drop-shadow(1px 1.5px 1px rgba(250,247,242,.95)) drop-shadow(-1px -1px 1.5px rgba(156,138,108,.35)); }
-@keyframes sway { 0%,100%{transform:rotate(-.8deg)} 50%{transform:rotate(.8deg)} }
-.chandelier-sway { transform-origin:top center; animation:sway 6.5s ease-in-out infinite; }
-@keyframes glow { 0%,100%{opacity:.75} 50%{opacity:1} }
-.candle-flame { animation:glow 2.4s ease-in-out infinite; }
-@keyframes pulse { 0%,100%{opacity:.7} 50%{opacity:1} }
-.pulse-prompt { animation:pulse 2.8s ease-in-out infinite; letter-spacing:.24em; }
-@keyframes drift { 0%{transform:translateY(-20px) rotate(0);opacity:0} 15%{opacity:.7} 85%{opacity:.6} 100%{transform:translateY(520px) translateX(35px) rotate(190deg);opacity:0} }
-.petal { position:absolute; top:0; width:11px; height:6px; background:linear-gradient(135deg,#c9b489,#9c8a6c); border-radius:70% 10% 70% 10%; opacity:0; pointer-events:none; animation:drift linear infinite; }
-#cover-screen { transition:opacity .85s ease, transform .85s ease, visibility .85s ease; }
-#cover-screen.opened { opacity:0; transform:scale(1.03); visibility:hidden; pointer-events:none; }
-.reveal { opacity:0; transform:translateY(22px); transition:opacity .85s ease, transform .85s ease; }
-.reveal.visible { opacity:1; transform:none; }
-.map-link { position:relative; display:inline-block; font:400 11px 'Montserrat',sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#5a574b; padding-bottom:6px; text-decoration:none; }
-.map-link::after { content:''; position:absolute; left:0; right:0; bottom:0; height:1px; background:#b39f7e; }
-.map-link:hover { color:#3b3a30; }
-.side-vine { position:absolute; top:0; bottom:0; width:34px; pointer-events:none; opacity:.8; }
-.side-vine.l { left:2px; } .side-vine.r { right:2px; transform:scaleX(-1); }
-.soft-card { background:#faf7f2; border:1px solid #e2dacb; border-radius:24px; box-shadow:0 12px 32px rgba(90,87,75,.08); }
-@media (prefers-reduced-motion:reduce){ .chandelier-sway,.candle-flame,.pulse-prompt,.petal{animation:none} .reveal{opacity:1;transform:none} }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f2e9">
+  <meta name="description" content="Join us for the Nikkah Ceremony of Shemina Shamsu and Misab Nedungandathil on Saturday, 12 December 2026, at Eventza Convention Centre, Kozhikode. Program time: 12.00 PM to 03.00 PM.">
+  <title>Shemina Shamsu &amp; Misab Nedungandathil — Nikkah Ceremony</title>
+  <link rel="canonical" href="https://shemina-misab-nikkah.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shemina &amp; Misab">
+  <meta property="og:title" content="Shemina Shamsu &amp; Misab Nedungandathil — Nikkah Ceremony">
+  <meta property="og:description" content="Saturday, 12 December 2026 · Program time: 12.00 PM to 03.00 PM · Eventza Convention Centre, Kozhikode. You are cordially invited to celebrate with us.">
+  <meta property="og:url" content="https://shemina-misab-nikkah.vercel.app/">
+  <meta property="og:image" content="https://shemina-misab-nikkah.vercel.app/shemina-misab-share-date-only-v6.jpg">
+  <meta property="og:image:secure_url" content="https://shemina-misab-nikkah.vercel.app/shemina-misab-share-date-only-v6.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="An elegant ivory and champagne gold Nikkah invitation for Shemina Shamsu and Misab Nedungandathil, 12 December 2026, Eventza Convention Centre.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shemina Shamsu &amp; Misab Nedungandathil — Nikkah Ceremony">
+  <meta name="twitter:description" content="Saturday, 12 December 2026 · Program time: 12.00 PM to 03.00 PM · Eventza Convention Centre, Kozhikode. You are cordially invited to celebrate with us.">
+  <meta name="twitter:image" content="https://shemina-misab-nikkah.vercel.app/shemina-misab-share-date-only-v6.jpg">
+  <meta name="twitter:image:alt" content="Ivory and champagne gold Nikkah invitation for Shemina Shamsu and Misab Nedungandathil.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f2e9'/%3E%3Crect x='3' y='3' width='26' height='26' rx='3' fill='none' stroke='%23b59a68'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='21' fill='%23755b36'%3E%26%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/ivory-wedding-frame-v4.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Cinzel:wght@400;600&amp;family=Cormorant+Garamond:ital,wght@0,400;1,300;1,400;1,500&amp;family=Noto+Serif:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=program-7">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="invitation.js?v=mobile-6" defer></script>
 </head>
-<body class="min-h-screen flex justify-center antialiased locked">
-
-<!-- Shared SVG defs (kept rendered but zero-size so patterns work) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <g id="gold-chandelier">
-      <line x1="100" y1="0" x2="100" y2="34" stroke="#9c8a6c" stroke-width="1.6" stroke-dasharray="3 2"/>
-      <path d="M90 34 C94 26,106 26,110 34 Z" fill="#b39f7e" stroke="#8a785c" stroke-width=".6"/>
-      <circle cx="100" cy="40" r="4" fill="#c9b489" stroke="#8a785c" stroke-width=".6"/>
-      <path d="M97 44 L103 44 L105 92 L95 92 Z" fill="#b39f7e" opacity=".9"/>
-      <ellipse cx="100" cy="68" rx="8" ry="4" fill="#d4cbb8" stroke="#9c8a6c" stroke-width=".7"/>
-      <ellipse cx="100" cy="92" rx="14" ry="5" fill="#c9b489" stroke="#8a785c" stroke-width=".7"/>
-      <g fill="none" stroke="#9c8a6c" stroke-width="1.3">
-        <path d="M92 92 C66 96,46 82,42 64"/><path d="M108 92 C134 96,154 82,158 64"/>
-        <path d="M94 92 C78 96,66 86,64 70"/><path d="M106 92 C122 96,134 86,136 70"/>
-        <path d="M96 92 C88 94,84 85,83 74"/><path d="M104 92 C112 94,116 85,117 74"/>
-      </g>
-      <g fill="#faf7f2" stroke="#c5bba5" stroke-width=".6">
-        <rect x="39" y="54" width="6" height="10" rx="1.5"/><rect x="61" y="60" width="6" height="10" rx="1.5"/>
-        <rect x="80" y="64" width="5.5" height="9" rx="1.5"/><rect x="114.5" y="64" width="5.5" height="9" rx="1.5"/>
-        <rect x="133" y="60" width="6" height="10" rx="1.5"/><rect x="155" y="54" width="6" height="10" rx="1.5"/>
-      </g>
-      <g fill="#f3d285">
-        <ellipse class="candle-flame" cx="42" cy="49" rx="2.6" ry="5.5"/><ellipse class="candle-flame" cx="64" cy="55" rx="2.5" ry="5"/>
-        <ellipse class="candle-flame" cx="82.7" cy="59.5" rx="2.3" ry="4.8"/><ellipse class="candle-flame" cx="117.2" cy="59.5" rx="2.3" ry="4.8"/>
-        <ellipse class="candle-flame" cx="136" cy="55" rx="2.5" ry="5"/><ellipse class="candle-flame" cx="158" cy="49" rx="2.6" ry="5.5"/>
-      </g>
-      <g fill="none" stroke="#c9b489" stroke-width=".8" stroke-dasharray="1.5 2">
-        <path d="M98 42 Q70 50 42 64"/><path d="M102 42 Q130 50 158 64"/>
-        <path d="M42 64 Q53 86 64 70"/><path d="M158 64 Q147 86 136 70"/>
-        <path d="M64 70 Q82 110 100 96"/><path d="M136 70 Q118 110 100 96"/>
-      </g>
-      <g fill="#faf7f2" stroke="#b39f7e" stroke-width=".6">
-        <ellipse cx="42" cy="76" rx="2" ry="4"/><ellipse cx="64" cy="84" rx="2" ry="4"/><ellipse cx="83" cy="96" rx="2.1" ry="4.2"/>
-        <ellipse cx="100" cy="108" rx="3" ry="5.8"/><ellipse cx="117" cy="96" rx="2.1" ry="4.2"/>
-        <ellipse cx="136" cy="84" rx="2" ry="4"/><ellipse cx="158" cy="76" rx="2" ry="4"/>
-      </g>
-    </g>
-    <pattern id="vine" x="0" y="0" width="34" height="120" patternUnits="userSpaceOnUse">
-      <path d="M12 0 C18 25,6 55,14 85 C18 100,14 112,12 120" fill="none" stroke="#d4cbb8" stroke-width="1.2"/>
-      <path d="M13 22 C24 18,28 28,15 30 Z" fill="#efeae0" stroke="#c5bba5" stroke-width=".8"/>
-      <path d="M12 46 C2 42,2 54,11 54 Z" fill="#efeae0" stroke="#c5bba5" stroke-width=".8"/>
-      <circle cx="22" cy="68" r="5" fill="#faf7f2" stroke="#d4cbb8" stroke-width=".8"/>
-      <circle cx="22" cy="68" r="1.8" fill="#d4cbb8"/>
-      <path d="M14 96 C26 92,28 104,15 104 Z" fill="#efeae0" stroke="#c5bba5" stroke-width=".8"/>
-    </pattern>
-  </defs>
-</svg>
-
-<!-- COVER -->
-<div id="cover-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-[#dfd8ca] cursor-pointer" role="button" tabindex="0" aria-label="Tap to open invitation">
-  <div class="relative w-full max-w-[480px] h-full sm:h-[94vh] sm:rounded-[28px] overflow-hidden linen-paper shadow-2xl flex flex-col items-center justify-center px-6 py-10 text-center">
-    <svg class="absolute inset-0 w-full h-full pointer-events-none embossed" viewBox="0 0 400 760" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M28 732 L28 128 C28 96,62 92,82 72 C110 44,154 24,200 24 C246 24,290 44,318 72 C338 92,372 96,372 128 L372 732 Z" fill="none" stroke="#d4cbb8" stroke-width="2"/>
-      <path d="M36 724 L36 132 C36 104,68 99,88 79 C114 53,156 33,200 33 C244 33,286 53,312 79 C332 99,364 104,364 132 L364 724 Z" fill="none" stroke="#c5bba5" stroke-width="1.2" stroke-dasharray="2 5"/>
-    </svg>
-    <svg class="side-vine l embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-    <svg class="side-vine r embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-
-    <div class="chandelier-sway -mt-12 mb-4 relative z-10">
-      <svg class="w-48 h-32 mx-auto" viewBox="0 0 200 120" aria-hidden="true"><use href="#gold-chandelier"/></svg>
-    </div>
-    <div class="relative z-10 inline-block px-5 py-1.5 rounded-full bg-creamCard/90 border border-borderSoft mb-6 shadow-sm">
-      <span class="font-sans text-[10px] font-medium tracking-[0.26em] uppercase text-mutedBrown">Nikkah Ceremony</span>
-    </div>
-    <h1 class="relative z-10 font-serif italic text-[38px] sm:text-[42px] leading-tight text-oliveCharcoal">Hashiya Fathima KV</h1>
-    <div class="relative z-10 flex items-center justify-center gap-4 my-3 w-48">
-      <span class="h-px flex-1 bg-stoneLight"></span><span class="font-serif italic text-2xl text-goldTaupe">&amp;</span><span class="h-px flex-1 bg-stoneLight"></span>
-    </div>
-    <h1 class="relative z-10 font-serif italic text-[38px] sm:text-[42px] leading-tight text-oliveCharcoal">Amal Mujeeb</h1>
-    <p class="relative z-10 font-sans text-[12px] tracking-[0.22em] uppercase text-oliveCharcoal/90 mt-6">6th January 2027</p>
-    <p class="relative z-10 mt-10 font-sans text-[11px] font-medium uppercase text-goldTaupe pulse-prompt">Tap to Open Invitation</p>
-  </div>
-</div>
-
-<!-- MAIN -->
-<main class="relative w-full max-w-[480px] min-h-screen linen-paper shadow-[0_0_50px_rgba(59,58,48,0.14)] overflow-hidden">
-  <svg class="side-vine l embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-  <svg class="side-vine r embossed" width="34" height="100%" aria-hidden="true"><rect width="34" height="100%" fill="url(#vine)"/></svg>
-
-  <!-- 1: Bismillah -->
-  <section class="relative px-10 pt-10 pb-16 text-center reveal">
-    <p class="font-arabic text-[32px] sm:text-[36px] text-oliveCharcoal leading-relaxed mb-2" dir="rtl" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-    <p class="font-serif font-semibold text-base text-mutedBrown tracking-wide">In the Name of Allah</p>
-    <p class="font-serif font-semibold text-[15px] text-softBrown tracking-wide mt-0.5">The Most Gracious &amp; The Most Merciful</p>
-    <div class="flex items-center justify-center gap-3 my-8"><span class="h-px w-14 bg-stoneLight"></span><span class="text-goldTaupe text-sm">✦</span><span class="h-px w-14 bg-stoneLight"></span></div>
-    <h2 class="font-serif italic text-[34px] sm:text-[38px] leading-[1.22] text-oliveCharcoal my-2">Mr. Hashim Palat &amp;<br />Mrs. Lubaina KV</h2>
-    <div class="flex items-center justify-center gap-3 my-8"><span class="h-px w-14 bg-stoneLight"></span><span class="text-goldTaupe text-sm">✦</span><span class="h-px w-14 bg-stoneLight"></span></div>
-    <p class="font-serif italic text-[20px] sm:text-[21px] leading-[1.6] text-oliveCharcoal/90 max-w-[330px] mx-auto">
-      With hearts full of joy and gratitude, we cordially invite your esteemed presence along with your family on the auspicious occasion of the Nikkah Ceremony of our beloved daughter. Your prayers, blessings, and gracious presence will make this sacred and joyous occasion truly memorable.
-    </p>
-  </section>
-
-  <!-- 2: Bride & Groom -->
-  <section class="relative px-10 py-14 text-center overflow-hidden reveal">
-    <div class="petal" style="left:14%;animation-duration:9.5s"></div>
-    <div class="petal" style="left:38%;animation-duration:12s;animation-delay:2.2s"></div>
-    <div class="petal" style="left:65%;animation-duration:10.5s;animation-delay:4.1s"></div>
-    <div class="petal" style="left:82%;animation-duration:13s;animation-delay:1.5s"></div>
-    <div class="chandelier-sway mb-6"><svg class="w-44 h-28 mx-auto" viewBox="0 0 200 120" aria-hidden="true"><use href="#gold-chandelier"/></svg></div>
-
-    <h2 class="font-serif italic text-[36px] sm:text-[40px] leading-tight text-oliveCharcoal">Hashiya Fathima KV</h2>
-    <p class="font-serif italic text-[18px] text-mutedBrown mt-1.5">D/o Hashim Palat &amp; Lubaina KV</p>
-    <div class="pt-2 font-serif text-[15px] leading-relaxed text-softBrown max-w-[330px] mx-auto space-y-1">
-      <p>Grand D/o Late Hasan Koya &amp; Kadeeshabi</p>
-      <p>&amp; Muhammed Salih &amp; Imbichi Fathimabi</p>
-    </div>
-
-    <div class="flex items-center justify-center gap-4 my-10"><span class="h-px w-16 bg-stoneLight"></span><span class="font-serif italic text-3xl text-goldTaupe">&amp;</span><span class="h-px w-16 bg-stoneLight"></span></div>
-
-    <h2 class="font-serif italic text-[36px] sm:text-[40px] leading-tight text-oliveCharcoal">Amal Mujeeb</h2>
-    <!-- EDIT: add the groom’s parents and grandparents here -->
-    <p class="font-serif italic text-[18px] text-mutedBrown mt-1.5">S/o Mujeeb &amp; Family</p>
-  </section>
-
-  <!-- 3: Date & Venue -->
-  <section class="relative px-8 py-14 text-center reveal">
-    <div class="soft-card px-6 py-10">
-      <p class="font-sans text-[10px] font-medium tracking-[0.26em] uppercase text-goldTaupe">Save the Date</p>
-      <p class="font-serif italic text-[40px] leading-tight text-oliveCharcoal mt-3">6th January</p>
-      <p class="font-sans text-[12px] tracking-[0.3em] text-mutedBrown mt-1">2027</p>
-      <p class="font-sans text-[11px] tracking-[0.22em] uppercase text-softBrown mt-1">Wednesday</p>
-      <div class="flex items-center justify-center gap-3 my-7"><span class="h-px w-12 bg-stoneLight"></span><span class="text-goldTaupe text-sm">✦</span><span class="h-px w-12 bg-stoneLight"></span></div>
-      <!-- EDIT: replace with the real venue, time and map link -->
-      <p class="font-serif text-[22px] text-oliveCharcoal">Venue details to be announced</p>
-      <p class="font-serif italic text-[16px] text-softBrown mt-1 mb-6">Time &amp; address will be shared soon</p>
-      <a class="map-link" href="#" target="_blank" rel="noopener">View on Map</a>
+<body>
+  <section class="cover slide" id="cover" aria-label="Nikkah Ceremony invitation">
+    <img class="background cover-background" src="assets/ivory-wedding-frame-v4.jpg" alt="" fetchpriority="high">
+    <div class="cover-wash" aria-hidden="true"></div>
+    <div class="gold-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="cover-content">
+      <p class="occasion enter" style="--delay:.15s">Nikkah Ceremony</p>
+      <div class="short-rule enter" style="--delay:.3s" aria-hidden="true"></div>
+      <h1 class="cover-name enter" style="--delay:.4s">Shemina Shamsu</h1>
+      <div class="ampersand enter" style="--delay:.6s" aria-hidden="true"><span>&amp;</span></div>
+      <p class="cover-name enter" style="--delay:.8s">Misab Nedungandathil</p>
+      <div class="short-rule date-rule enter" style="--delay:1.05s" aria-hidden="true"></div>
+      <p class="cover-date enter" style="--delay:1.15s"><time datetime="2026-12-12">12th December 2026</time></p>
+      <button class="open-invitation enter" style="--delay:1.3s" id="open-invitation">Tap to Open Invitation</button>
     </div>
   </section>
 
-  <!-- 4: Closing -->
-  <section class="relative px-10 pt-6 pb-20 text-center reveal">
-    <p class="font-arabic text-[26px] text-oliveCharcoal leading-relaxed" dir="rtl" lang="ar">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
-    <p class="font-serif italic text-[18px] text-mutedBrown mt-3 max-w-[300px] mx-auto">May Allah bless you both, shower His blessings upon you, and unite you in goodness.</p>
-    <div class="flex items-center justify-center gap-3 my-8"><span class="h-px w-14 bg-stoneLight"></span><span class="text-goldTaupe text-sm">✦</span><span class="h-px w-14 bg-stoneLight"></span></div>
-    <p class="font-serif italic text-[22px] text-oliveCharcoal">With love, the families of<br />Hashim Palat &amp; Lubaina KV</p>
-  </section>
-</main>
+  <main id="invitation" tabindex="-1">
+    <section class="slide welcome" id="welcome" aria-label="An invitation from the family">
+      <div class="background welcome-background" aria-hidden="true"></div>
+      <div class="welcome-content reveal">
+        <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="translation">In the Name of Allah<br>The Most Gracious &amp; The Most Merciful</p>
+        <div class="ornament" aria-hidden="true"><span>✦</span></div>
+        <p class="hosts">Mr. Shamsu C P &amp;<br>Mrs. Sajitha Shamsu</p>
+        <p class="address">‘Almas’ House Kappad, Kozhikode</p>
+        <a class="phone" href="tel:+919745284615">9745284615</a>
+        <div class="ornament" aria-hidden="true"><span>✦</span></div>
+        <p class="invitation-note">With hearts full of joy and gratitude, we cordially invite your esteemed presence along with your family on the auspicious occasion of the Nikkah Ceremony of our beloved daughter. Your prayers, blessings, and gracious presence will make this sacred and joyous occasion truly memorable.</p>
+      </div>
+      <a class="scroll-hint" href="#couple" aria-label="Continue to the couple and ceremony details"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
 
-<script>
-(function () {
-  var cover = document.getElementById('cover-screen');
-  function openInvite() {
-    cover.classList.add('opened');
-    document.body.classList.remove('locked');
-    window.scrollTo(0, 0);
-  }
-  cover.addEventListener('click', openInvite);
-  cover.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openInvite(); }
-  });
-  var items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.12 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('visible'); });
-  }
-})();
-</script>
+    <section class="slide couple" id="couple" aria-label="The couple and ceremony details">
+      <div class="background couple-background" aria-hidden="true"></div>
+      <div class="couple-content reveal">
+        <h2 class="couple-name">Shemina Shamsu</h2>
+        <p class="parents">D/o Shamsu C P &amp; Sajitha Shamsu</p>
+        <p class="grandparents">Grand d/o late Moideen kutty &amp; Zainaba (Kunjimol)<br>&amp; Mammu &amp; Rasiya</p>
+        <div class="ampersand couple-ampersand" aria-hidden="true"><span>&amp;</span></div>
+        <h2 class="couple-name">Misab Nedungandathil</h2>
+        <p class="parents">S/o Shoukathali N &amp; Fareeda Valiya Thodukayil</p>
+        <p class="grandparents">Grand s/o late Muhammed Nedungandathil Soaps &amp; Late Sainaba &amp; Muhammed Valiya Thodukayil &amp; Ayisha</p>
+        <div class="short-rule" aria-hidden="true"></div>
+        <p class="ceremony-date"><time datetime="2026-12-12">Saturday, 12 December 2026</time></p>
+        <a class="map-link" href="https://maps.app.goo.gl/dpEAFGBU5dGbjFDe6?g_st=iw" target="_blank" rel="noopener noreferrer">View on Google Maps</a>
+      </div>
+      <a class="scroll-hint" href="#ceremony" aria-label="Continue to the ceremony venue"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="slide event-details" id="ceremony" aria-label="Nikkah ceremony venue">
+      <div class="background floral-background" aria-hidden="true"></div>
+      <div class="event-content reveal">
+        <div class="ornament" aria-hidden="true"><span>✦</span></div>
+        <p class="event-date"><time datetime="2026-12-12">Saturday, 12 December 2026</time></p>
+        <p class="event-label program-time-label">Program time</p>
+        <div class="event-time" aria-label="Program time: 12.00 PM to 03.00 PM, Indian Standard Time">
+          <div><p class="time-label">From</p><p class="time-value"><time datetime="2026-12-12T12:00:00+05:30">12.00<span>PM</span></time></p></div>
+          <div><p class="time-label">To</p><p class="time-value"><time datetime="2026-12-12T15:00:00+05:30">03.00<span>PM</span></time></p></div>
+        </div>
+        <p class="event-label">Nikkah Ceremony</p>
+        <h2 class="venue-name">Eventza Convention Centre</h2>
+        <p class="venue-address">M-DIT Engineering College Road,<br>Modakallur, Ulliyeri, Kozhikode,<br>Kerala 673323</p>
+        <a class="map-link event-directions" href="https://maps.app.goo.gl/dpEAFGBU5dGbjFDe6?g_st=iw" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        <div class="ornament" aria-hidden="true"><span>✦</span></div>
+        <p class="insha-allah">Insha Allah</p>
+        <p class="compliments-label">With best compliments from</p>
+        <p class="compliments-names">Mr. Shamsu C P &amp;<br>Mrs. Sajitha Shamsu</p>
+      </div>
+      <a class="scroll-hint" href="#countdown" aria-label="Continue to the countdown and location"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <section class="closing-section" aria-label="Countdown and location">
+      <div class="closing-wrap">
+        <section class="detail-card reveal" id="countdown" aria-labelledby="countdown-title">
+          <div class="ornament" aria-hidden="true"><span>✦</span></div>
+          <h2 class="card-title" id="countdown-title">Counting Down</h2>
+          <div class="countdown" id="countdown-clock" role="timer" aria-label="Time until the wedding date, 12 December 2026" data-target="2026-12-12T00:00:00+05:30">
+            <div class="countdown-unit"><span class="countdown-number" id="countdown-days">00</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countdown-hours">00</span><span class="countdown-label">Hrs</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countdown-minutes">00</span><span class="countdown-label">Min</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countdown-seconds">00</span><span class="countdown-label">Sec</span></div>
+          </div>
+          <noscript><p class="countdown-fallback">Saturday, 12 December 2026</p></noscript>
+        </section>
+
+        <section class="detail-card location-card reveal" id="location" aria-labelledby="location-title">
+          <div class="ornament" aria-hidden="true"><span>✦</span></div>
+          <h2 class="card-title" id="location-title">Find Us</h2>
+          <p class="venue-name">Eventza Convention Centre</p>
+          <p class="venue-address">M-DIT Engineering College Road,<br>Modakallur, Ulliyeri, Kozhikode,<br>Kerala 673323</p>
+          <div class="map-card">
+            <a class="map-preview" href="https://maps.app.goo.gl/dpEAFGBU5dGbjFDe6?g_st=iw" target="_blank" rel="noopener noreferrer" aria-label="Open Eventza Convention Centre in Google Maps">
+              <div class="map-grid" aria-hidden="true"><i class="map-block"></i><i class="map-road road-one"></i><i class="map-road road-two"></i><i class="map-road road-three"></i><i class="map-road road-four"></i><i class="map-pin-halo"></i><i class="map-pin"></i></div>
+            </a>
+            <div class="map-caption">
+              <div class="map-caption-text"><p>Eventza Convention Centre</p><span>M-DIT Engineering College Road, Modakallur</span></div>
+              <a class="directions-button" href="https://maps.app.goo.gl/dpEAFGBU5dGbjFDe6?g_st=iw" target="_blank" rel="noopener noreferrer">Directions</a>
+            </div>
+          </div>
+        </section>
+
+        <footer class="closing-names">
+          <div class="ornament" aria-hidden="true"><span>✦</span></div>
+          <p>Shemina Shamsu &amp; Misab Nedungandathil</p>
+        </footer>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
