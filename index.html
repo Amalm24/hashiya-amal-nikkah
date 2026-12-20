@@ -8,6 +8,7 @@
 <meta property="og:description" content="Nikkah Ceremony of Hashiya Fathima KV and Amal Mujeeb, Wednesday, 6 January 2027 at 11 AM, White Castle Auditorium." />  
 <meta name="description" content="Nikkah Ceremony of Hashiya Fathima KV and Amal Mujeeb, 6th January 2027, White Castle Auditorium." />
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preload" as="image" href="floral-vine.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -41,10 +42,10 @@ body.locked { overflow:hidden; }
 .map-link { position:relative; display:inline-block; font:400 11px 'Montserrat',sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#5a574b; padding-bottom:6px; text-decoration:none; }
 .map-link::after { content:''; position:absolute; left:0; right:0; bottom:0; height:1px; background:#b39f7e; }
 .map-link:hover { color:#3b3a30; }
-.side-vine { position:absolute; top:0; bottom:0; width:100px; pointer-events:none; background:url('floral-vine.png') right top / 100% auto repeat-y; -webkit-mask-image:linear-gradient(to left,#000 60%,transparent); mask-image:linear-gradient(to left,#000 60%,transparent); }
+.side-vine { position:absolute; top:0; bottom:0; width:100px; pointer-events:none; background:url('floral-vine.webp') right top / 100% auto repeat-y; -webkit-mask-image:linear-gradient(to left,#000 60%,transparent); mask-image:linear-gradient(to left,#000 60%,transparent); }
 .side-vine.r { right:0; }
 .side-vine.l { left:0; transform:scaleX(-1); }
-.side-vine.cover { height:62%; width:175px; background:url('floral-vine.png') right bottom / auto 100% no-repeat; -webkit-mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); -webkit-mask-composite:source-in; mask-composite:intersect; }
+.side-vine.cover { height:62%; width:175px; background:url('floral-vine.webp') right bottom / auto 100% no-repeat; -webkit-mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); mask-image:linear-gradient(to left,#000 55%,transparent),linear-gradient(to top,#000 70%,transparent); -webkit-mask-composite:source-in; mask-composite:intersect; }
 .side-vine.r.cover { top:auto; bottom:0; }
 .side-vine.l.cover { top:0; bottom:auto; transform:rotate(180deg); }
 .soft-card { background:#faf7f2; border:1px solid #e2dacb; border-radius:24px; box-shadow:0 12px 32px rgba(90,87,75,.08); }
