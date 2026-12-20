@@ -186,17 +186,17 @@ main .reveal {
 }
 /* TEMPORARY TEST */
 #cover-screen {
-    display: none !important;
+    display: flex !important;
+    position: fixed !important;
+    inset: 0;
+    z-index: 9999;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
 }
 
-main {
-    display: block !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-}
-
-main .reveal {
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: none !important;
+#cover-screen.opened {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
