@@ -184,7 +184,7 @@ main .reveal {
     transform: none !important;
     visibility: visible !important;
 }
-/* TEMPORARY TEST */
+/* FINAL COVER FIX */
 #cover-screen {
     display: flex !important;
     position: fixed !important;
@@ -193,6 +193,7 @@ main .reveal {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
 }
 
 #cover-screen.opened {
