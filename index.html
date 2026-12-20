@@ -204,7 +204,7 @@ body.locked { overflow:hidden; }
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openInvite(); }
   });
   // Countdown target (start of 6 Jan 2027, India time)
-  var EVENT = new Date('2027-01-06T00:00:00+05:30').getTime();
+  var EVENT = new Date('2027-01-06T11:00:00+05:30').getTime();
   var cd = { d:document.getElementById('cd-d'), h:document.getElementById('cd-h'), m:document.getElementById('cd-m'), s:document.getElementById('cd-s') };
   function pad(n){ return String(n).padStart(2,'0'); }
   function tick(){
